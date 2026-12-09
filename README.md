@@ -29,4 +29,6 @@ L'espèce Quercus ilex présente la biomasse moyenne la plus élevée.
 Une forte corrélation positive a été observée entre la surface foliaire et la biomasse.
 
 ## Auteur
-Wissal
+Wissal Boudraa 
+Boudrfa wafa 
+
